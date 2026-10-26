@@ -1,5 +1,5 @@
-const CACHE = "ontdek-marcus-v19";
-const ASSETS = ["/", "/index.html", "/styles.css?v=19", "/app.js?v=19", "/manifest.webmanifest", "/icon.svg"];
+const CACHE = "ontdek-marcus-v21";
+const ASSETS = ["/", "/index.html", "/styles.css?v=21", "/app.js?v=21", "/manifest.webmanifest", "/icon.svg", "/kinderdoop-handout.pdf", "/kinderdoop-handout-preview.png"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));

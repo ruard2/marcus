@@ -224,3 +224,86 @@ h1 { margin: 0; max-width: 760px; font-size: clamp(3.2rem, 8vw, 6.6rem); }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; }
 }
+.handout-attachment {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(23, 61, 58, 0.18);
+}
+
+.handout-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.handout-heading h3,
+.handout-heading .eyebrow {
+  margin: 0;
+}
+
+.handout-heading .eyebrow {
+  margin-bottom: 0.25rem;
+}
+
+.handout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.handout-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.65rem;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  background: #173d3a;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.handout-button.secondary {
+  border: 1px solid #173d3a;
+  background: transparent;
+  color: #173d3a;
+}
+
+.handout-preview-link {
+  display: block;
+  width: 100%;
+  border: 1px solid rgba(23, 61, 58, 0.2);
+  border-radius: 18px;
+  background: #f5f3ed;
+  overflow: hidden;
+}
+
+.handout-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.handout-arguments li + li {
+  margin-top: 1rem;
+}
+
+.handout-arguments p {
+  margin: 0.35rem 0 0;
+}
+
+@media (max-width: 640px) {
+  .handout-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .handout-actions,
+  .handout-button {
+    width: 100%;
+  }
+
+}

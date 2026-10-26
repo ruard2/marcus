@@ -491,18 +491,45 @@ const themeTopics = {
   "4": [{
     id: "doop",
     label: "Thema: kinderdoop en geloofsdoop",
-    title: "Wat zegt de doop: mijn keuze of Gods belofte?",
-    intro: "Twee accenten en de gereformeerde verbondslijn",
-    content: `<p>Marcus 1:4 beslist de discussie niet rechtstreeks. Johannes’ doop bereidt Israël voor op Jezus en is niet precies hetzelfde als de christelijke doop. Toch helpt dit vers om te vragen wat bekering, vergeving en doop met elkaar te maken hebben.</p>
-      <h3>Het geloofsdoopaccent</h3>
-      <p>Voorstanders van de geloofsdoop benadrukken de volgorde die in Handelingen vaak zichtbaar is: mensen horen het evangelie, geloven, bekeren zich en worden daarna gedoopt. De doop is zo het openbare antwoord en getuigenis van iemand die Jezus persoonlijk volgt. Zij verwijzen onder andere naar Handelingen 2:38, 8:36–38 en Romeinen 6:3–4.</p>
-      <h3>Het gereformeerde accent</h3>
-      <p>In de gereformeerde traditie is de doop allereerst een teken en zegel van <strong>Gods belofte</strong>, niet van de kracht van ons geloof. Zoals kinderen in het Oude Testament bij Gods verbond hoorden, worden ook kinderen van gelovigen tot de zichtbare verbondsgemeenschap gerekend. Daarbij worden Genesis 17:7, Handelingen 2:39, de huisdoop in Handelingen 16 en Kolossenzen 2:11–12 genoemd.</p>
-      <h3>Evangelisatie en kinderen zijn niet dezelfde situatie</h3>
-      <p>Wanneer Handelingen volwassenen tot geloof, bekering en doop oproept, bereikt het evangelie mensen die nog buiten de christelijke gemeente staan. Gereformeerden volgen diezelfde weg bij volwassen nieuwkomers. Bij kinderen is de vraag anders: hoe kijkt God naar kinderen die al binnen een gelovig gezin en de gemeente opgroeien? Paulus noemt kinderen van één gelovige ouder ‘heilig’—voor God apart gezet (1 Korinthe 7:14).</p>
-      <h3>Waarom gereformeerd?</h3>
-      <p>De gereformeerde keuze rust op de doorgaande lijn van <strong>genade en verbond</strong>. God begint, belooft en vormt een gemeenschap. Daarom vertelt de doop niet eerst hoe sterk mijn keuze voor God is, maar hoe genadig zijn keuze en belofte zijn. Deze lijn is al vroeg in de kerkgeschiedenis zichtbaar en werd eeuwenlang in het grootste deel van de kerk gevolgd. De doop redt echter niet automatisch en vervangt persoonlijk geloof nooit. Een gedoopt kind wordt juist opgeroepen Gods belofte zelf in geloof te omhelzen.</p>
-      <p><strong>Gespreksvraag:</strong> Wat verlies je wanneer de doop alleen over mijn keuze gaat—en wat verlies je wanneer persoonlijk geloof niet meer nodig lijkt?</p>`
+    title: "Kinderdoop: God begint",
+    intro: "Kinderdoop en Bijbellezen in context",
+    content: `<p><strong>De kernvraag:</strong> Begint het bij onze keuze voor God, of bij Gods belofte aan ons? Bij de doop staat Gods genade voorop. Hij roept ons tot geloof en bekering.</p>
+      <h3>1. Eerst de context: “Bekeer je en laat je dopen”</h3>
+      <ul>
+        <li><strong>Handelingen 2:38:</strong> Petrus spreekt tot mensen die Jezus nog niet als Messias erkennen. Zij moeten zich bekeren en laten dopen.</li>
+        <li>Die volgorde klopt bij nieuwe gelovigen: evangelie horen → geloven → gedoopt worden. Dat geldt ook vandaag voor volwassenen die tot geloof komen.</li>
+        <li><strong>Zendingsvoorbeeld:</strong> Een zendeling verkondigt voor het eerst het evangelie in een dorp. Volwassenen komen tot geloof en worden gedoopt. Maar wat zegt dit over de kinderen die later in deze christelijke gezinnen geboren worden? Op zichzelf nog niets.</li>
+        <li><strong>Bijbellezen in context:</strong> Wie spreekt? Tot wie? In welke situatie? En hoe past de tekst in het hele verhaal van de Bijbel?</li>
+      </ul>
+      <h3>2. Vijf Bijbelse argumenten voor de kinderdoop</h3>
+      <ol class="handout-arguments">
+        <li><strong>God geeft zijn verbond ook aan kinderen — Genesis 17:7–12</strong><p>God verbindt zich aan Abraham én zijn nakomelingen. Baby’s ontvangen het verbondsteken voordat zij bewust kunnen geloven. Gods belofte gaat voorop.</p></li>
+        <li><strong>De belofte is ook voor de kinderen — Handelingen 2:38–39</strong><p>Petrus noemt niet alleen bekering en doop, maar ook: “voor u ... en voor uw kinderen”. De belofte strekt zich uit tot volgende generaties en tot allen die God roept.</p></li>
+        <li><strong>Doop en besnijdenis zijn met Christus verbonden — Kolossenzen 2:11–12</strong><p>Paulus spreekt over besnijdenis in Christus en de doop. De gereformeerde uitleg ziet daarin continuïteit tussen de verbondstekenen. Het is geen letterlijk bevel om baby’s te dopen, maar een argument vanuit samenhang.</p></li>
+        <li><strong>Hele huishoudens worden gedoopt — Handelingen 16:14–15, 30–34; 1 Korintiërs 1:16</strong><p>Bij Lydia, de gevangenbewaarder en Stefanas wordt over een huisgezin gesproken. We weten niet of er baby’s bij waren; dit ondersteunt het gezinsperspectief, maar bewijst kinderdoop niet op zichzelf.</p></li>
+        <li><strong>Kinderen van gelovigen zijn niet zomaar buitenstaanders — 1 Korintiërs 7:14</strong><p>Paulus noemt kinderen van een gelovige ouder “heilig”: zij hebben een bijzondere plaats. Dat betekent niet dat zij automatisch gered zijn, maar is wel relevant voor hun plaats in de geloofsgemeenschap.</p></li>
+      </ol>
+      <h3>3. Wat betekent jouw doop vandaag?</h3>
+      <ul>
+        <li>De kinderdoop zegt niet: je bent automatisch gered. Ook jij wordt geroepen tot persoonlijk geloof en bekering.</li>
+        <li>De kinderdoop zegt wel: God kwam met zijn belofte naar jou toe vóórdat jij iets kon terugzeggen. Vertrouw Hem en leef met Christus.</li>
+      </ul>
+      <p><strong>Bespreekvraag:</strong> Waarom is “eerst geloven, dan dopen” een goed antwoord in een zendingssituatie, maar nog geen volledig antwoord op de vraag naar kinderdoop?</p>
+      <section class="handout-attachment" aria-labelledby="kinderdoop-handout-title">
+        <div class="handout-heading">
+          <div>
+            <p class="eyebrow">Handout als bijlage</p>
+            <h3 id="kinderdoop-handout-title">Bekijk de volledige A4-pagina</h3>
+          </div>
+          <div class="handout-actions">
+            <a class="handout-button" href="/kinderdoop-handout.pdf" target="_blank" rel="noopener">Open PDF</a>
+            <a class="handout-button secondary" href="/kinderdoop-handout.pdf" download="Kinderdoop_handout.pdf">Download</a>
+          </div>
+        </div>
+        <a class="handout-preview-link" href="/kinderdoop-handout.pdf" target="_blank" rel="noopener" aria-label="Open de volledige handout als PDF">
+          <img class="handout-preview" src="/kinderdoop-handout-preview.png" alt="Volledige handout Kinderdoop: God begint">
+        </a>
+      </section>`
   }],
   "8": [{
     id: "geestesdoop",
