@@ -332,8 +332,227 @@ const passages = [
       ["Jakobus 2:17–19", "Feiten kennen zonder levend vertrouwen is niet genoeg."],
       ["Johannes 6:44; Efeze 2:8–10", "God neemt het initiatief in redding en nieuw leven."]
     ]
+  },
+  {
+    id: "16-20",
+    ref: "Marcus 1:16–20",
+    title: "De radicaliteit van het volgen van Jezus",
+    summary: "Jezus roept vier vissers midden in hun werk: kom, volg Mij.",
+    primaryLabel: "PERSOONLIJKE TOEPASSING",
+    primary: "Als Jezus werkelijk het laatste woord heeft over jouw toekomst, welke plannen, zekerheden of verlangens zou je dan misschien moeten loslaten? Is er iets waarin je al weet wat Jezus van je vraagt, maar waarin je gehoorzaamheid uitstelt?",
+    questions: [
+      "Wie neemt het initiatief in de ontmoeting tussen Jezus en de vissers?",
+      "Waarmee zijn de vier mannen bezig wanneer Jezus hen roept? Wat zegt dit over de manier waarop Jezus mensen roept?",
+      "Jezus geeft niet alleen een opdracht, maar doet ook een belofte. Welke?",
+      "Wat laten de vier mannen achter? Welke betekenis heeft het woord ‘meteen’?",
+      "Wat is het verschil tussen Jezus volgen en alleen naar Jezus luisteren?"
+    ],
+    explanation: `
+      <p>Opvallend is dat Jezus zelf het initiatief neemt. De vissers zijn niet op zoek naar een geestelijke leermeester. Jezus komt hun dagelijkse bestaan binnen en roept hen om Hem te volgen.</p>
+      <p>Zijn oproep is radicaal. Hun werk, inkomen, familie en toekomst worden ondergeschikt aan hun verbondenheid met Jezus. Dat betekent niet dat iedere christen zijn beroep of familie moet verlaten, maar wel dat niets in het leven belangrijker mag zijn dan Jezus.</p>
+      <p>Tegelijkertijd bevat zijn oproep een prachtige belofte: Hij zal hen vissers van mensen maken. Jezus roept geen mensen die al geschikt zijn voor zijn Koninkrijk. Hij roept mensen die Hij zelf geschikt zal maken.</p>
+      <p>Discipelschap begint daarom niet bij onze mogelijkheden, maar bij zijn roeping. Het is niet alleen een uitnodiging om iets te geloven, maar om ons leven door Hem te laten vormen. Bonhoeffer bedoelt met sterven het sterven van de oude mens, het loslaten van de aanspraak om zelf heer over je leven te zijn.</p>`,
+    core: "Jezus roept je niet omdat je alles al kunt, maar omdat Hij je wil maken tot wie je in zijn Koninkrijk mag zijn.",
+    refs: [
+      ["Lucas 9:57–62", "Welke mogelijke belemmeringen om Jezus te volgen worden genoemd? Waarom reageert Jezus zo radicaal?"],
+      ["Johannes 15:16", "Wat betekent het dat Jezus ons uitkiest, in plaats van andersom?"]
+    ]
+  },
+  {
+    id: "21-28",
+    ref: "Marcus 1:21–28",
+    title: "Het gezag van Jezus en de geestelijke strijd",
+    summary: "In de synagoge onderwijst Jezus met gezag en een onreine geest moet op zijn woord wijken.",
+    primaryLabel: "PERSOONLIJKE TOEPASSING",
+    primary: "Hoe bewust ben jij van de geestelijke strijd waarin je leeft? Waar zie je verleiding tot leugen, bitterheid, haat, verslaving of wanhoop? Hoe strijd jij tegen het kwaad: met waarheid, gebed, geloof, gehoorzaamheid en liefde? Kies één concrete stap voor deze week.",
+    questions: [
+      "Wat is volgens de aanwezigen het verschil tussen het onderwijs van Jezus en dat van de schriftgeleerden?",
+      "Wat zegt de onreine geest over Jezus? Waarom is hij bang voor Hem?",
+      "Hoe bevrijdt Jezus de man? Wat valt je op aan de eenvoud waarmee Hij dat doet?",
+      "Geloof jij dat demonen werkelijk bestaan, ook vandaag? Welke vragen roept dit verhaal bij je op?",
+      "Lees ook vers 32–34. Maakt Marcus onderscheid tussen ziekte en demonische gebondenheid?"
+    ],
+    explanation: `
+      <p>Marcus spreekt over onreine geesten als werkelijke geestelijke machten. Jezus ontmoet hier niet alleen menselijke gebrokenheid, maar ook kwaad dat zich tegen God verzet. De geest herkent Hem en weet dat zijn macht bedreigd wordt. Jezus spreekt met gezag (Grieks: <em>exousia</em>) en de geest moet wijken.</p>
+      <p>Bestaan demonen ook vandaag? Vanuit het Bijbelse wereldbeeld is de geestelijke strijd niet verdwenen. Efeze 6 beschrijft haar als werkelijkheid voor de gemeente. De Bijbel geeft ons echter geen volledig overzicht van hoe demonen werken. Leugen, verleiding en beschuldiging behoren tot de manieren waarop het kwaad werkzaam is (Johannes 8:44; Openbaring 12:10).</p>
+      <p>Kunnen mensen ziek worden door demonen? In sommige verhalen wordt lichamelijk lijden verbonden met demonische activiteit (Lucas 13:10–16). Maar Marcus maakt ook onderscheid tussen zieken en mensen met demonen. Ziekte, epilepsie of psychische klachten zijn op zichzelf geen bewijs van demonische invloed. Zoek bij klachten passende medische of psychologische hulp; gebed en professionele zorg sluiten elkaar niet uit.</p>
+      <p>Hoe strijd je? Niet door achter iedere moeilijkheid een demon te zoeken en ook niet door mensen als vijanden te behandelen. Efeze 6 wijst op waarheid, gerechtigheid, vrede, geloof, heil, Gods Woord en gebed. Weersta verleiding, belijd zonde, vergeef, zoek steun bij medegelovigen en houd vast aan Christus. De overwinning begint niet bij onze kracht, maar bij zijn overwinning.</p>
+      <p>C.S. Lewis waarschuwt in zijn voorwoord zowel tegen ongeloof in demonen als tegen een ongezonde belangstelling voor hen. Beide kunnen ons afleiden van Christus.</p>`,
+    core: "Neem de geestelijke strijd serieus, maar houd je ogen gericht op Jezus, die sterker is dan het kwaad.",
+    refs: [
+      ["Efeze 6:10–18", "Tegen wie is onze strijd gericht? Welke wapens geeft God ons en hoe gebruik je die concreet?"],
+      ["Jakobus 4:7–8 en 1 Petrus 5:8–9", "Hoe kunnen wij weerstand bieden aan de duivel?"],
+      ["Marcus 9:14–29 en Johannes 9:1–3", "Welke verbinding tussen lichamelijk lijden en geestelijk kwaad zie je, en welke conclusies mag je juist niet zomaar trekken?"],
+      ["Kolossenzen 2:13–15", "Waarom hoeven christenen niet vanuit angst te strijden?"]
+    ]
+  },
+  {
+    id: "29-31",
+    ref: "Marcus 1:29–31",
+    title: "Herstel met het oog op dienstbaarheid",
+    summary: "Jezus pakt Simons zieke schoonmoeder bij de hand; genezen gaat zij dienen.",
+    primaryLabel: "PERSOONLIJKE TOEPASSING",
+    primary: "Welke mogelijkheden, gaven of vormen van herstel heb jij van God ontvangen? Hoe zou je die deze week concreet kunnen gebruiken om iemand anders te dienen?",
+    questions: [
+      "Wat doen de mensen rondom Jezus wanneer zij merken dat de schoonmoeder van Simon ziek is?",
+      "Welke drie handelingen van Jezus worden in vers 31 beschreven?",
+      "Wat valt je op aan de persoonlijke manier waarop Jezus haar helpt?",
+      "Wat doet de vrouw onmiddellijk nadat zij genezen is?",
+      "Welk verband zou er kunnen bestaan tussen ontvangen genade en dienstbaarheid?"
+    ],
+    explanation: `
+      <p>Marcus beschrijft deze genezing opvallend persoonlijk. Jezus gaat naar de vrouw toe, neemt haar bij de hand en richt haar op. Zijn gezag gaat samen met nabijheid en zorg.</p>
+      <p>Nadat zij genezen is, dient zij Jezus en de anderen. Marcus gebruikt hiervoor het Griekse werkwoord <em>diakoneō</em>. Hetzelfde werkwoord wordt in Marcus 10:45 gebruikt wanneer Jezus spreekt over zijn eigen roeping om te dienen.</p>
+      <p>De tekst vertelt niet dat de vrouw haar genezing moest verdienen door te dienen. De volgorde is precies andersom: eerst wordt zij geholpen, daarna dient zij.</p>
+      <p>Daarin herkennen we een belangrijk patroon van het evangelie. Wij dienen God niet om zijn genade te ontvangen, maar omdat wij zijn genade ontvangen hebben. Christelijke vrijheid betekent daarom niet dat we eindelijk helemaal voor onszelf kunnen leven. Het betekent dat we bevrijd worden om lief te hebben en te dienen.</p>`,
+    core: "Jezus bevrijdt ons niet alleen ergens van, maar ook ergens toe.",
+    refs: [
+      ["Marcus 10:42–45", "Hoe verschilt Jezus’ visie op grootheid van die van de wereld?"],
+      ["Galaten 5:13–14", "Waartoe zijn christenen bevrijd? Hoe verhouden vrijheid en dienstbaarheid zich tot elkaar?"],
+      ["Romeinen 12:1", "Hoe vormt Gods barmhartigheid de grondslag voor onze toewijding?"]
+    ]
+  },
+  {
+    id: "32-34",
+    ref: "Marcus 1:32–34",
+    title: "De doorbraak van Gods Koninkrijk",
+    summary: "Na zonsondergang staat de hele stad aan de deur: Jezus geneest velen en drijft demonen uit.",
+    primaryLabel: "PERSOONLIJKE TOEPASSING",
+    primary: "Waar verlang jij in je eigen leven of in deze wereld naar de doorbraak van Gods Koninkrijk? Hoe kun je vanuit dat verlangen bidden en handelen, ook wanneer het volledige herstel nog uitblijft?",
+    questions: [
+      "Waarom worden de zieken pas na zonsondergang bij Jezus gebracht? Wat heeft dit te maken met vers 21?",
+      "Welke vormen van gebrokenheid komt Jezus hier tegen?",
+      "Wat vertellen de genezingen en bevrijdingen ons over het karakter van Gods Koninkrijk?",
+      "Waarom zou Jezus niet willen dat de demonen bekendmaken wie Hij is?",
+      "Welke verbinding zie je tussen deze gebeurtenissen en Marcus 1:14–15?"
+    ],
+    explanation: `
+      <p>Marcus laat ons zien wat er gebeurt wanneer Gods Koninkrijk dichtbij komt. Ziekte en demonische machten worden teruggedrongen. Mensen die gevangen zitten in de gebrokenheid van deze wereld, ervaren iets van Gods herstellende macht.</p>
+      <p>Het heil dat Jezus brengt, heeft dus niet alleen betrekking op onze ziel of ons leven na de dood. God heeft de hele mens en uiteindelijk de hele schepping op het oog.</p>
+      <p>Toch moeten we onderscheid maken tussen de komst van Gods Koninkrijk en de voltooiing ervan. Niet alle ziekte verdwijnt uit de wereld. Niet alle lijden wordt onmiddellijk weggenomen. Ook in het Nieuwe Testament blijven gelovigen worstelen met ziekte, vervolging en sterfelijkheid.</p>
+      <p>De wonderen van Jezus zijn tekenen en voorproeven van Gods toekomst. In Jezus breekt die toekomst al binnen in het heden. Christenen leven daarom in de spanning van het reeds en het nog niet. Wij mogen Gods herstel verwachten en daarvoor bidden, zonder te beweren dat alle gebrokenheid nu al moet verdwijnen.</p>`,
+    core: "In Jezus zien we iets van de wereld zoals God die uiteindelijk zal maken.",
+    refs: [
+      ["Jesaja 35:1–10", "Welke veranderingen worden aangekondigd wanneer God komt om zijn volk te verlossen? Welke herken je bij Jezus?"],
+      ["Mattheüs 12:28", "Wat zegt Jezus zelf over het verband tussen het uitdrijven van demonen en de komst van Gods Koninkrijk?"],
+      ["Romeinen 8:18–25", "Waarom ervaren wij nog steeds zoveel gebrokenheid, terwijl Gods Koninkrijk al gekomen is?"]
+    ]
+  },
+  {
+    id: "35-39",
+    ref: "Marcus 1:35–39",
+    title: "Gebed, afhankelijkheid en trouw aan je roeping",
+    summary: "Na een drukke dag zoekt Jezus in het donker de stilte om te bidden — en trekt dan verder.",
+    primaryLabel: "PERSOONLIJKE TOEPASSING",
+    primary: "Welke plaats heeft gebed in jouw dagelijkse leven? Bid je vooral wanneer je iets nodig hebt, of zoek je ook Gods nabijheid om Wie Hij is? Reserveer deze week dagelijks een moment zonder telefoon of afleiding om bij God te zijn. Breng je zorgen, luister naar zijn Woord en bid om zijn wil.",
+    questions: [
+      "Wat doet Jezus de ochtend na een bijzonder drukke dag?",
+      "Welke details noemt Marcus over het tijdstip en de plaats waar Jezus bidt? Wat kost deze keuze Hem?",
+      "Waarom zou Jezus de afzondering zoeken, juist nu iedereen Hem nodig lijkt te hebben?",
+      "Wat verwachten Simon en de anderen van Jezus? Hoe reageert Hij?",
+      "Wat zegt Jezus zelf over het doel waarvoor Hij gekomen is?"
+    ],
+    explanation: `
+      <p>Iedereen zoekt Jezus. Vanuit menselijk perspectief is dit het ideale moment om zijn werk in Kapernaüm verder uit te bouwen. De mensen zijn enthousiast, zijn bekendheid groeit en er is nog genoeg nood. Maar Jezus staat vroeg op, terwijl het nog donker is, en zoekt een eenzame plaats om te bidden.</p>
+      <p>Dat is opmerkelijk. Als zelfs de Zoon van God de afzondering en het gebed zoekt, hoeveel te meer hebben wij die nodig? Gebed is voor Jezus geen noodoplossing wanneer alles misgaat. Juist na een dag waarop alles lijkt te lukken, zoekt Hij de Vader. Gebed hoort niet alleen bij onze zwakte, maar bij onze relatie met God.</p>
+      <p>Bidden is meer dan God vragen om dingen te doen. Het is ook tijd doorbrengen met Hem, Hem aanbidden, onze verlangens bij Hem brengen en ons laten richten op zijn wil. De stilte kan ons bewust maken van hoeveel stemmen ons leven bepalen. Jezus maakt ruimte voor zijn Vader, zelfs wanneer de wereld om Hem heen om aandacht vraagt.</p>
+      <p>Wanneer de discipelen Hem vinden, proberen ze Hem terug te brengen naar de plek waar iedereen op Hem wacht. Jezus laat zich echter niet leiden door zijn populariteit. Hij weet waarvoor Hij gekomen is: ook elders moet Hij verkondigen. Marcus vertelt niet wat Jezus precies gebeden heeft. Wel plaatst hij het gebed tussen het succes in Kapernaüm en Jezus’ beslissing om verder te trekken.</p>
+      <p>Niet iedere mogelijkheid is een roeping. Niet iedere verwachting is een opdracht. Gebed helpt ons om ons leven niet te laten beheersen door de omstandigheden, maar om ons telkens opnieuw op God te richten.</p>`,
+    core: "Gebed is niet een onderbreking van het leven met God, maar een wezenlijk onderdeel ervan.",
+    refs: [
+      ["Lucas 5:15–16", "Welk verband zie je tussen de groeiende populariteit van Jezus en zijn gewoonte om zich terug te trekken?"],
+      ["Mattheüs 6:5–13", "Wat leert Jezus over de plaats, houding en inhoud van het gebed?"],
+      ["Johannes 5:19 en 30", "Hoe beschrijft Jezus zijn afhankelijkheid van de Vader?"],
+      ["Marcus 14:32–42", "Welke plaats heeft gebed in de moeilijkste momenten van Jezus’ leven?"]
+    ]
+  },
+  {
+    id: "40-45",
+    ref: "Marcus 1:40–45",
+    title: "De ontferming van Jezus en de omwisseling van plaats",
+    summary: "Jezus raakt een onreine man aan en maakt hem rein; daarna moet Jezus zelf buiten blijven.",
+    primaryLabel: "PERSOONLIJKE TOEPASSING",
+    primary: "Zijn er dingen waardoor jij je vies, onaanraakbaar of onwaardig voelt? Misschien schaam je je voor wat je gedaan hebt, of draag je schaamte over iets wat jou is aangedaan. Durf je daarmee naar Jezus toe te gaan? Wat betekent het voor jou dat Hij niet terugdeinst voor gebroken mensen?",
+    questions: [
+      "Hoe benadert de melaatse Jezus? Waarover is hij zeker en waarover is hij onzeker?",
+      "Lees Leviticus 13:45–46. Wat zou het voor deze man betekend hebben om dag in, dag uit onrein te zijn?",
+      "Hoe reageert Jezus? Waarom is het zo opmerkelijk dat Hij de man aanraakt?",
+      "Welke opdracht krijgt de genezen man? Gehoorzaamt hij en wat zijn de gevolgen?",
+      "Waar bevindt Jezus zich aan het einde van het verhaal? Welke omwisseling ontdek je?"
+    ],
+    explanation: `
+      <p>Stel je voor dat je iedere keer wanneer iemand in de buurt komt, moet roepen dat je onrein bent. Dat mensen afstand van je houden. Dat je niet meer vanzelfsprekend aan tafel zit met je gezin, tussen de anderen woont of deelneemt aan het godsdienstige leven. Misschien weet je nauwelijks meer hoe het voelt wanneer iemand je zonder angst aanraakt. Leviticus 13:45–46 geeft een beeld van die ingrijpende afzondering.</p>
+      <p>De Bijbelse aanduiding melaatsheid omvat verschillende huidaandoeningen en is niet noodzakelijk hetzelfde als de moderne ziekte lepra. Rituele onreinheid is ook niet hetzelfde als persoonlijke schuld. Toch helpt dit verhaal ons iets te begrijpen van de ervaring van uitsluiting en schaamte.</p>
+      <p>De man twijfelt niet aan Jezus’ macht. Hij zegt niet: als U kunt, maar: als U wilt. Zijn onzekerheid heeft betrekking op de bereidheid van Jezus. Misschien is hij gewend geraakt aan afwijzing. Jezus had hem op afstand kunnen genezen. Toch strekt Hij zijn hand uit en raakt hem aan. Hij wil hem reinigen.</p>
+      <p>Wordt Jezus dan niet onrein? Volgens de reinheidswetten kon contact met menselijke onreinheid rituele gevolgen hebben (Leviticus 5:3). Marcus vermeldt echter niet dat Jezus onrein wordt of een reinigingsritueel ondergaat. Het accent ligt juist op de omgekeerde beweging: de onreinheid van de man verdwijnt. Jezus’ heiligheid blijkt sterker dan zijn onreinheid.</p>
+      <p>Er is een oude tekstvariant in vers 41: de meeste vertalingen lezen dat Jezus met ontferming bewogen is; andere handschriften spreken van boosheid. Hoe men die variant ook beoordeelt, Jezus’ bereidheid om de man aan te raken en te reinigen staat vast.</p>`,
+    core: "Jezus deinst niet terug voor onze gebrokenheid; Hij komt dichtbij om te reinigen en te herstellen.",
+    refs: [
+      ["Leviticus 13:45–46 en 14:1–20", "Wat betekent onreinheid voor iemands plaats in de gemeenschap? Hoe wordt de weg naar terugkeer geopend?"],
+      ["Mattheüs 8:16–17 en Jesaja 53:3–6", "Hoe verbindt Mattheüs Jezus’ genezingen met het dragen van onze ziekten en ons lijden?"],
+      ["Hebreeën 13:11–13 en 2 Korinthe 5:21", "Welke omwisseling vindt plaats in het lijden van Christus?"],
+      ["Hebreeën 4:14–16", "Waarom mogen wij met vrijmoedigheid tot God naderen?"]
+    ]
+  },
+  {
+    id: "16-45",
+    overview: true,
+    ref: "Marcus 1:16–45 als geheel",
+    title: "Wie is Jezus werkelijk?",
+    summary: "Terugblik op het hele gedeelte: iedereen zoekt Jezus, maar wie volgt Hem?",
+    primaryLabel: "PERSOONLIJKE TOEPASSING",
+    primary: "Als Jezus niet langer aan jouw verwachtingen zou voldoen, zou je Hem dan nog steeds volgen? Zoek je uiteindelijk Jezus zelf, of vooral wat Hij jou kan geven?",
+    questions: [
+      "Welke verschillende reacties op Jezus kom je in dit gedeelte tegen?",
+      "Wie weet in vers 24 al wie Jezus is, terwijl de mensen zich nog over Hem verwonderen?",
+      "Waarom zoeken de mensen Jezus volgens vers 32–37? Is dat hetzelfde als de reden waarom de discipelen Hem volgen?",
+      "Op welke momenten verbiedt Jezus anderen om over Hem te spreken?",
+      "Welke verschillen ontdek je tussen Jezus kennen, bewonderen, nodig hebben, gehoorzamen en volgen?"
+    ],
+    explanation: `
+      <p>Een van de belangrijkste thema’s van het Marcusevangelie is de identiteit van Jezus. Marcus heeft de lezer in het eerste vers al verteld dat Jezus de Christus is. De mensen in het verhaal moeten echter nog ontdekken wie Hij werkelijk is.</p>
+      <p>De discipelen verlaten hun netten en volgen Hem. De onreine geesten herkennen Hem en vrezen zijn macht. De mensen in de synagoge verwonderen zich over zijn gezag. De schoonmoeder van Simon wordt genezen en dient Hem. De menigte zoekt genezing en bevrijding. De melaatse vertrouwt op zijn macht, maar gehoorzaamt niet aan zijn opdracht.</p>
+      <p>Bijzonder is dat Jezus zowel de demonen als de genezen melaatse verbiedt om over Hem te spreken. Dit verschijnsel wordt in de uitleg van Marcus vaak het Messiasgeheim genoemd.</p>
+      <p>Een belangrijke verklaring hiervoor is dat Jezus niet los van zijn lijden en sterven begrepen kan worden. Wie alleen zijn wonderen ziet, kan gemakkelijk een verkeerd beeld krijgen van zijn messiaanse roeping. Jezus is geen wonderdoener die gekomen is om al onze wensen te vervullen. Hij is de Koning die zijn leven geeft voor zijn onderdanen.</p>
+      <p>Dat wordt bijzonder duidelijk in Marcus 8. Petrus belijdt dat Jezus de Christus is, maar verzet zich onmiddellijk wanneer Jezus over zijn komende lijden spreekt. Hij gebruikt de juiste titel, maar begrijpt nog niet wat die titel inhoudt. Ook vandaag kunnen wij Jezus belijden en tegelijkertijd een beeld van Hem hebben dat vooral aansluit bij onze eigen verlangens.</p>`,
+    core: "Werkelijk geloof betekent niet alleen erkennen wie Jezus is, maar Hem ook aanvaarden zoals Hij zichzelf bekendmaakt.",
+    refs: [
+      ["Marcus 8:27–35", "Waarom is de belijdenis van Petrus op zichzelf nog niet voldoende? Wat begrijpt hij nog niet over Jezus?"],
+      ["Marcus 10:35–45", "Welk beeld hebben Jakobus en Johannes van de heerschappij van Jezus? Hoe corrigeert Jezus dat beeld?"],
+      ["Marcus 15:37–39", "Wie belijdt hier dat Jezus de Zoon van God is? Waarom is het opmerkelijk dat deze belijdenis juist bij het kruis klinkt?"]
+    ],
+    closing: {
+      title: "Iedereen zoekt Jezus, maar wie volgt Hem?",
+      text: [
+        "Door heel Marcus 1:16–45 heen zien we mensen die op verschillende manieren met Jezus omgaan. Het is mogelijk om onder de indruk te zijn van Jezus zonder Hem te volgen. Om veel over Hem te weten zonder Hem lief te hebben. Om zijn hulp te ontvangen zonder Hem te gehoorzamen. Zelfs om enthousiast over Hem te vertellen en tegelijkertijd zijn woorden naast je neer te leggen.",
+        "Het gedeelte begint echter met een eenvoudige, maar allesomvattende uitnodiging: volg Mij. De vraag waarmee Marcus ons confronteert, is daarom niet alleen of wij in Jezus geloven, maar ook welke plaats Jezus daadwerkelijk in ons leven heeft."
+      ],
+      questions: [
+        "In welke persoon of groep uit dit Bijbelgedeelte herken jij jezelf het meest?",
+        "Welk aspect van Jezus’ karakter raakt of verrast jou het meest?",
+        "Welk beeld van Jezus moet in jouw denken misschien gecorrigeerd worden?",
+        "Wat zou het concreet betekenen om deze week achter Jezus aan te gaan?",
+        "Wat zou je op grond van dit Bijbelgedeelte aan Jezus willen vragen?"
+      ],
+      prayer: "Heer Jezus, leer mij U kennen zoals U werkelijk bent. Bewaar mij ervoor dat ik U alleen zoek om wat U mij kunt geven. Leer mij vertrouwen op uw macht, rusten in uw ontferming en gehoorzamen aan uw woorden. Vorm mij tot iemand die U volgt, ook wanneer uw weg anders is dan de weg die ik zelf zou kiezen. Laat iets van uw Koninkrijk zichtbaar worden in mijn leven. Amen."
+    }
   }
 ];
+
+const studies = [
+  {
+    id: "1-15",
+    title: "Het goede nieuws begint",
+    passages: ["1", "2-3", "4", "5", "6-7", "8", "9", "10-11", "12-13", "14", "15"]
+  },
+  {
+    id: "16-45",
+    title: "Wanneer Gods Koninkrijk dichtbij komt",
+    passages: ["16-20", "21-28", "29-31", "32-34", "35-39", "40-45", "16-45"],
+    note: "Gebruik je eigen Bijbelvertaling. Citaten uit anderstalige werken zijn eigen Nederlandse vertalingen; bronverwijzingen staan bij de citaten."
+  }
+];
+const studyOf = id => studies.find(study => study.passages.includes(id)) || studies[0];
 
 const translations = {
   "1": {
@@ -390,6 +609,41 @@ const translations = {
     NBV21: "Dit was wat Hij zei: ‘De tijd is aangebroken, het koninkrijk van God is nabij: kom tot inkeer en geloof dit goede nieuws.’",
     HSV: "En Hij zei: De tijd is vervuld en het Koninkrijk van God is nabijgekomen; bekeer u en geloof het Evangelie.",
     BGT: "Hij zei: ‘Gods nieuwe wereld is dichtbij. Geloof dat goede nieuws! Dit is het moment om je leven te veranderen.’"
+  },
+  "16-20": {
+    NBV21: "<sup class=\"verse-num\">16</sup>Toen Jezus langs het Meer van Galilea liep, zag Hij Simon en Andreas, de broer van Simon, die hun netten uitwierpen in het meer; het waren vissers. <sup class=\"verse-num\">17</sup>Jezus zei tegen hen: ‘Kom, volg Mij! Ik zal van jullie vissers van mensen maken.’ <sup class=\"verse-num\">18</sup>Meteen lieten ze hun netten achter en volgden Hem. <sup class=\"verse-num\">19</sup>Iets verderop zag Hij Jakobus, de zoon van Zebedeüs, en zijn broer Johannes, die in hun boot bezig waren met het herstellen van de netten, <sup class=\"verse-num\">20</sup>en direct riep Hij hen. Ze lieten hun vader Zebedeüs met de dagloners achter in de boot en volgden Hem.",
+    HSV: "<sup class=\"verse-num\">16</sup>En toen Hij bij de zee van Galilea wandelde, zag Hij Simon en Andreas, zijn broer, het net in de zee werpen, want zij waren vissers. <sup class=\"verse-num\">17</sup>En Jezus zei tegen hen: Kom achter Mij aan, en Ik zal maken dat u vissers van mensen wordt. <sup class=\"verse-num\">18</sup>En zij lieten meteen hun netten achter en volgden Hem. <sup class=\"verse-num\">19</sup>En toen Hij vandaar wat verdergegaan was, zag Hij Jakobus, de zoon van Zebedeüs, en Johannes, zijn broer, die in het schip de netten aan het herstellen waren. <sup class=\"verse-num\">20</sup>En meteen riep Hij hen, en zij lieten hun vader Zebedeüs in het schip achter met de loonarbeiders en gingen weg, Hem achterna.",
+    BGT: "<sup class=\"verse-num\">16</sup>Op een dag liep Jezus langs het Meer van Galilea. Daar zag hij twee broers: Simon en Andreas. Het waren vissers. Ze gooiden hun netten uit in het water. <sup class=\"verse-num\">17</sup>Jezus zei tegen hen: ‘Kom, ga met mij mee. Ik zal jullie leren om mensen te vangen in plaats van vissen.’ <sup class=\"verse-num\">18</sup>Meteen lieten Simon en Andreas hun netten liggen, en ze gingen met Jezus mee. <sup class=\"verse-num\">19</sup>Een eindje verder zag Jezus twee andere broers: Jakobus en Johannes. Hun vader heette Zebedeüs. Jakobus en Johannes zaten in hun boot netten te repareren. <sup class=\"verse-num\">20</sup>Toen Jezus hen riep, gingen ze met hem mee. Ze lieten hun vader met zijn arbeiders in de boot achter."
+  },
+  "21-28": {
+    NBV21: "<sup class=\"verse-num\">21</sup>Ze kwamen in Kafarnaüm, en op de eerstvolgende sabbat ging Jezus naar de synagoge en onderwees er de mensen. <sup class=\"verse-num\">22</sup>Ze waren diep onder de indruk van zijn onderricht, want Hij sprak hen toe als iemand met gezag, en niet zoals de schriftgeleerden. <sup class=\"verse-num\">23</sup>Op dat moment was er in de synagoge ook een man die bezeten was door een onreine geest, en hij schreeuwde: <sup class=\"verse-num\">24</sup>‘Wat hebben wij met Jou te maken, Jezus van Nazaret? Ben Je gekomen om ons te vernietigen? Ik weet wel wie Je bent, de heilige van God.’ <sup class=\"verse-num\">25</sup>Jezus sprak hem streng toe en zei: ‘Zwijg en ga uit hem weg!’ <sup class=\"verse-num\">26</sup>De onreine geest deed de man stuiptrekken en verliet hem met een luide schreeuw. <sup class=\"verse-num\">27</sup>Iedereen was zo verbijsterd dat ze tegen elkaar zeiden: ‘Wat is dit allemaal? Een nieuwe leer met groot gezag! Zelfs als Hij onreine geesten een bevel geeft, wordt Hij gehoorzaamd.’ <sup class=\"verse-num\">28</sup>Het nieuws over Jezus verspreidde zich algauw overal in Galilea.",
+    HSV: "<sup class=\"verse-num\">21</sup>En zij kwamen in Kapernaüm; en op de sabbat ging Hij meteen naar de synagoge en gaf Hij onderwijs. <sup class=\"verse-num\">22</sup>En ze stonden versteld van Zijn onderricht, want Hij onderwees hen als gezaghebbende en niet zoals de schriftgeleerden. <sup class=\"verse-num\">23</sup>Nu was er in hun synagoge een man met een onreine geest, en die schreeuwde: <sup class=\"verse-num\">24</sup>Ga weg! Wat hebben wij met U te maken, Jezus de Nazarener? Bent U gekomen om ons te gronde te richten? Ik weet Wie U bent, namelijk de Heilige van God. <sup class=\"verse-num\">25</sup>En Jezus bestrafte hem en zei: Zwijg! Ga uit hem weg! <sup class=\"verse-num\">26</sup>En de onreine geest deed hem stuiptrekken en ging, roepend met luide stem, uit hem weg. <sup class=\"verse-num\">27</sup>En zij waren allen verbaasd, zodat zij elkaar vroegen: Wat is dit? Wat voor een nieuwe leer is dit, dat Hij ook de onreine geesten met gezag bevel geeft en zij Hem gehoorzaam zijn? <sup class=\"verse-num\">28</sup>En het gerucht over Hem verspreidde zich meteen in heel de omgeving van Galilea.",
+    BGT: "<sup class=\"verse-num\">21</sup>Jezus en zijn leerlingen gingen naar Kafarnaüm. Toen het sabbat was, gingen ze naar de synagoge. Daar gaf Jezus de mensen uitleg over God. <sup class=\"verse-num\">22</sup>De woorden van Jezus maakten diepe indruk. De mensen dachten: Hij spreekt als iemand met macht! Hij spreekt heel anders dan de wetsleraren. <sup class=\"verse-num\">23</sup>Opeens begon er in de synagoge iemand te schreeuwen. Het was een man die een kwade geest in zich had. <sup class=\"verse-num\">24</sup>Hij schreeuwde: ‘Jij daar, Jezus uit Nazaret! Laat me met rust! Je bent zeker gekomen om mij te vernietigen? Ik weet precies wie je bent. Jij bent gestuurd door God.’ <sup class=\"verse-num\">25</sup>Maar Jezus zei streng tegen de kwade geest: ‘Stil! Ga weg uit die man.’ <sup class=\"verse-num\">26</sup>De kwade geest schudde de man door elkaar, schreeuwde hard en verdween. <sup class=\"verse-num\">27</sup>Iedereen was stomverbaasd. De mensen zeiden tegen elkaar: ‘Wat is hier aan de hand? Jezus vertelt ons nieuwe dingen over God. Hij spreekt met macht. Zelfs de kwade geesten doen wat hij zegt.’ <sup class=\"verse-num\">28</sup>En het nieuws over Jezus werd al snel bekend in heel Galilea."
+  },
+  "29-31": {
+    NBV21: "<sup class=\"verse-num\">29</sup>Toen ze uit de synagoge kwamen, gingen ze rechtstreeks naar het huis van Simon en Andreas, samen met Jakobus en Johannes. <sup class=\"verse-num\">30</sup>Simons schoonmoeder lag met koorts in bed, en ze spraken met Jezus over haar. <sup class=\"verse-num\">31</sup>Hij ging naar haar toe, pakte haar hand vast en hielp haar overeind. Toen verliet de koorts haar, en ze begon voor hen te zorgen.",
+    HSV: "<sup class=\"verse-num\">29</sup>En toen zij uit de synagoge gegaan waren, gingen zij meteen naar het huis van Simon en Andreas, met Jakobus en Johannes. <sup class=\"verse-num\">30</sup>En de schoonmoeder van Simon lag met koorts op bed, en zij spraken meteen met Hem over haar. <sup class=\"verse-num\">31</sup>En Hij ging naar haar toe, pakte haar hand en richtte haar op, en meteen verliet de koorts haar; en zij diende hen.",
+    BGT: "<sup class=\"verse-num\">29</sup>Toen Jezus en zijn leerlingen uit de synagoge kwamen, gingen ze naar het huis van Simon en Andreas. <sup class=\"verse-num\">30-31</sup>Jezus hoorde dat de schoonmoeder van Simon met koorts in bed lag. Hij ging naar haar toe. Hij pakte haar hand vast en hielp haar opstaan. Toen had ze meteen geen koorts meer. Ze ging eten klaarmaken voor Jezus en zijn leerlingen."
+  },
+  "32-34": {
+    NBV21: "<sup class=\"verse-num\">32</sup>’s Avonds laat, toen de zon al was ondergegaan, brachten de mensen alle zieken en bezetenen naar Hem toe; <sup class=\"verse-num\">33</sup>alle inwoners van de stad hadden zich bij de deur van het huis verzameld. <sup class=\"verse-num\">34</sup>Hij genas vele zieken van allerlei kwalen. Ook dreef Hij veel demonen uit, maar Hij stond ze niet toe om iets te zeggen, want ze wisten wie Hij was.",
+    HSV: "<sup class=\"verse-num\">32</sup>Toen het nu avond geworden was en de zon onderging, brachten ze bij Hem allen die er slecht aan toe waren, en hen die door demonen bezeten waren. <sup class=\"verse-num\">33</sup>En heel de stad had zich verzameld bij de deur. <sup class=\"verse-num\">34</sup>En Hij genas er velen, die er door allerlei ziekten slecht aan toe waren, en dreef veel demonen uit, en Hij liet de demonen niet toe te spreken, omdat zij Hem kenden.",
+    BGT: "<sup class=\"verse-num\">32-34</sup>’s Avonds laat, toen het donker was, kwamen alle inwoners van de stad naar Jezus toe. Ze hadden alle zieken meegenomen. En ook iedereen die een kwade geest in zich had. Jezus maakte veel mensen beter die allerlei verschillende ziektes hadden. Ook jaagde hij de kwade geesten weg uit de mensen. En hij zei tegen die kwade geesten: ‘Je mag aan niemand vertellen wie ik ben.’"
+  },
+  "35-39": {
+    NBV21: "<sup class=\"verse-num\">35</sup>Vroeg in de ochtend, toen het nog helemaal donker was, stond Hij op, ging naar buiten en liep naar een eenzame plek om daar te bidden. <sup class=\"verse-num\">36</sup>Maar Simon en de anderen die bij hem waren, gingen Hem zoeken <sup class=\"verse-num\">37</sup>en toen ze Hem gevonden hadden zeiden ze tegen Hem: ‘Iedereen is naar U op zoek!’ <sup class=\"verse-num\">38</sup>Toen zei Hij: ‘Laten we ergens anders heen gaan, naar de dorpen hier in de omtrek, zodat Ik ook daar het goede nieuws kan verkondigen. Daarvoor ben Ik immers op weg gegaan.’ <sup class=\"verse-num\">39</sup>In heel Galilea verkondigde Hij het goede nieuws in de synagogen en dreef Hij demonen uit.",
+    HSV: "<sup class=\"verse-num\">35</sup>En 's morgens vroeg, nog diep in de nacht, stond Hij op, ging naar buiten en begaf Zich naar een eenzame plaats, en bad daar. <sup class=\"verse-num\">36</sup>En Simon en die bij hem waren, gingen Hem achterna, <sup class=\"verse-num\">37</sup>en toen zij Hem gevonden hadden, zeiden zij tegen Hem: Iedereen zoekt U! <sup class=\"verse-num\">38</sup>En Hij zei tegen hen: Laten wij naar de naburige plaatsen gaan, opdat Ik ook daar predik, want daarvoor ben Ik uitgegaan. <sup class=\"verse-num\">39</sup>En Hij predikte in hun synagogen door heel Galilea en dreef de demonen uit.",
+    BGT: "<sup class=\"verse-num\">35</sup>’s Ochtends vroeg, toen het nog donker was, stond Jezus op en ging naar buiten. Hij liep naar een stille plek buiten de stad. Daar wilde hij bidden. <sup class=\"verse-num\">36</sup>Maar Simon en de andere leerlingen kwamen achter hem aan. <sup class=\"verse-num\">37</sup>Toen ze Jezus gevonden hadden, zeiden ze: ‘Iedereen zoekt u.’ <sup class=\"verse-num\">38</sup>Maar Jezus zei: ‘We gaan weer verder. Ik moet het goede nieuws ook op andere plaatsen in de buurt vertellen. Daarom ben ik op weg gegaan.’ <sup class=\"verse-num\">39</sup>Jezus reisde rond door heel Galilea. In alle synagogen vertelde hij het goede nieuws. En overal jaagde hij kwade geesten weg uit de mensen."
+  },
+  "40-45": {
+    NBV21: "<sup class=\"verse-num\">40</sup>Er kwam iemand naar Hem toe die door een huidziekte onrein was; hij smeekte Hem om hulp en zei, terwijl hij op zijn knieën viel: ‘Als U wilt, kunt U mij rein maken.’ <sup class=\"verse-num\">41</sup>Jezus kreeg medelijden, stak zijn hand uit, raakte hem aan en zei: ‘Ik wil het, word rein.’ <sup class=\"verse-num\">42</sup>En meteen verdween zijn ziekte en hij was rein. <sup class=\"verse-num\">43</sup>Jezus stuurde hem weg met de ernstige waarschuwing: <sup class=\"verse-num\">44</sup>‘Denk erom dat u er met niemand over praat, maar ga u aan de priester laten zien en breng als getuigenis voor de mensen het reinigingsoffer dat Mozes heeft voorgeschreven.’ <sup class=\"verse-num\">45</sup>Maar toen de man vertrokken was, ging hij overal breeduit rondvertellen wat er gebeurd was, waardoor Jezus niet langer openlijk in een stad kon verschijnen, maar op eenzame plaatsen buiten de steden moest blijven. Toch bleven de mensen van alle kanten naar Hem toe komen.",
+    HSV: "<sup class=\"verse-num\">40</sup>En er kwam een melaatse naar Hem toe, die Hem smeekte en voor Hem op de knieën viel en tegen Hem zei: Als U wilt, kunt U mij reinigen. <sup class=\"verse-num\">41</sup>En Jezus, innerlijk met ontferming bewogen, stak Zijn hand uit, raakte hem aan en zei tegen hem: Ik wil het, word gereinigd! <sup class=\"verse-num\">42</sup>En toen Hij dit gezegd had, week de melaatsheid meteen van hem, en hij werd gereinigd. <sup class=\"verse-num\">43</sup>En nadat Hij hem streng vermaand had, stuurde Hij hem meteen weg, <sup class=\"verse-num\">44</sup>en zei tegen hem: Denk erom dat u tegen niemand iets zegt, maar ga heen, laat uzelf aan de priester zien, en breng als offer voor uw reiniging wat Mozes voorgeschreven heeft, tot een getuigenis voor hen. <sup class=\"verse-num\">45</sup>Maar nadat hij weggegaan was, begon hij veel dingen te verkondigen en de zaak overal bekend te maken, zodat Hij niet meer openlijk in de stad kon komen; maar Hij was buiten in de eenzame plaatsen en ze kwamen van alle kanten naar Hem toe.",
+    BGT: "<sup class=\"verse-num\">40</sup>Er kwam ook een man met een huidziekte bij Jezus. Hij knielde voor Jezus en vroeg hem om hulp. De man zei: ‘Als u wilt, kunt u mij beter maken.’ <sup class=\"verse-num\">41</sup>Jezus had medelijden met de man. Hij raakte hem aan en zei: ‘Ik wil dat je beter wordt.’ <sup class=\"verse-num\">42</sup>Meteen werd de man beter. Zijn huidziekte was weg. <sup class=\"verse-num\">43</sup>Voordat Jezus de man liet gaan, waarschuwde hij hem. Hij zei: <sup class=\"verse-num\">44</sup>‘Denk erom, je mag aan niemand vertellen wat er gebeurd is.’ Ook zei hij: ‘Ga naar de tempel. Daar moet de priester vaststellen dat je beter bent. En je moet het offer brengen dat verplicht is volgens de wet van Mozes. Dan kunnen de mensen zien dat je echt beter bent.’ <sup class=\"verse-num\">45</sup>Maar toen die man wegging, vertelde hij aan iedereen steeds weer wat er gebeurd was. Daardoor kon Jezus niet langer overal komen. Hij bleef op eenzame plaatsen. Maar zelfs daar kwamen de mensen van alle kanten naar hem toe."
+  },
+  "16-45": {
+    NBV21: "<em>Terugblik en afsluiting.</em> Kijk terug op heel Marcus 1:16–45: wie is deze Jezus, en wie volgt Hem werkelijk?",
+    HSV: "<em>Terugblik en afsluiting.</em> Kijk terug op heel Marcus 1:16–45: wie is deze Jezus, en wie volgt Hem werkelijk?",
+    BGT: "<em>Terugblik en afsluiting.</em> Kijk terug op heel Marcus 1:16–45: wie is deze Jezus, en wie volgt Hem werkelijk?"
   }
 };
 
@@ -404,7 +658,14 @@ const featuredQuestions = {
   "10-11": [0, 2, 4],
   "12-13": [0, 1, 4],
   "14": [0, 1, 3],
-  "15": [0, 2, 4]
+  "15": [0, 2, 4],
+  "16-20": [0, 1, 2, 3, 4],
+  "21-28": [0, 1, 2, 3, 4],
+  "29-31": [0, 1, 2, 3, 4],
+  "32-34": [0, 1, 2, 3, 4],
+  "35-39": [0, 1, 2, 3, 4],
+  "40-45": [0, 1, 2, 3, 4],
+  "16-45": [0, 1, 2, 3, 4]
 };
 
 const quotes = {
@@ -432,6 +693,48 @@ const quotes = {
     {
       text: "De wereld komt niet voort uit eenzaamheid of chaos. Vóór alle dingen is er de eeuwige liefde van Vader, Zoon en Geest.",
       source: "Om te onthouden"
+    }
+  ],
+  "16-20": [
+    {
+      text: "Wanneer Christus iemand roept, roept Hij hem om te komen en te sterven.",
+      source: "Dietrich Bonhoeffer, Navolging (1937), hoofdstuk ‘Discipelschap en het kruis’; The Cost of Discipleship, p. 99."
+    }
+  ],
+  "21-28": [
+    {
+      text: "Er zijn twee gelijke en tegengestelde fouten waarin ons menselijk geslacht kan vervallen met betrekking tot de duivels.",
+      source: "C.S. Lewis, The Screwtape Letters (1942), voorwoord. Bron: gutenbergcanada.ca/ebooks/ebooks/lewiscs-screwtapeletters/lewiscs-screwtapeletters-00-h.html"
+    }
+  ],
+  "29-31": [
+    {
+      text: "Een christen is een volkomen vrije heer over allen, aan niemand onderworpen. Een christen is een volkomen dienstbare knecht van allen, aan iedereen onderworpen.",
+      source: "Maarten Luther, Over de vrijheid van een christen (1520), openingsstellingen."
+    }
+  ],
+  "32-34": [
+    {
+      text: "In de persoon en de zending van Jezus overwon het Koninkrijk van God het koninkrijk van Satan.",
+      source: "George Eldon Ladd, geciteerd in ‘Longing for His Appearing’, Ministry, juli 2015 (ministrymagazine.org/archive/2015/07/longing-for-his-appearing)."
+    }
+  ],
+  "35-39": [
+    {
+      text: "Het gebed graaft de schatten op die het evangelie van onze Heer aan het oog van het geloof onthult.",
+      source: "Johannes Calvijn, Institutie, III.20.2."
+    }
+  ],
+  "40-45": [
+    {
+      text: "Hij neemt onze zwakheden op Zich en draagt onze ziekten.",
+      source: "Mattheüs 8:17, eigen weergave van de verwijzing naar Jesaja 53:4."
+    }
+  ],
+  "16-45": [
+    {
+      text: "Maar laten we niet aankomen met neerbuigende onzin over zijn grootheid als menselijke leermeester.",
+      source: "C.S. Lewis, Mere Christianity (1952), boek II, hoofdstuk 3."
     }
   ]
 };
@@ -468,6 +771,14 @@ const passageContext = {
   "15": {
     title: "De kern van Jezus’ eerste boodschap",
     text: "Dit vers vat Jezus’ verkondiging samen: Gods beslissende tijd is gekomen, zijn koningschap is dichtbij en mensen worden opgeroepen tot bekering en geloof."
+  },
+  "16-20": {
+    title: "Wanneer Gods Koninkrijk dichtbij komt",
+    text: "In Marcus 1:14-15 verkondigt Jezus dat de tijd vervuld is en het Koninkrijk van God nabijgekomen is. Hij roept mensen op zich te bekeren en het evangelie te geloven. In de daaropvolgende gebeurtenissen laat Marcus zien wat de komst van dat Koninkrijk concreet betekent. Jezus roept mensen, onderwijst met gezag, bevrijdt, geneest en herstelt. Maar tegelijkertijd ontstaat er een steeds belangrijkere vraag: wie is deze Jezus en wat betekent het om Hem te volgen?"
+  },
+  "16-45": {
+    title: "Marcus 1:16–45 als geheel",
+    text: "Na zes gedeelten kijken we terug op het geheel: wie is Jezus werkelijk, en wat betekent het om Hem te volgen?"
   }
 };
 
@@ -546,12 +857,26 @@ const themeTopics = {
       <h3>Waaraan kun je zijn werk herkennen?</h3>
       <p>De Geest verheerlijkt Jezus, overtuigt van zonde, wekt vertrouwen in Christus, getuigt van het kindschap, vormt liefde en andere vrucht, en geeft gaven om anderen te dienen. Een bijzondere ervaring kan echt en kostbaar zijn, maar een ervaring zonder liefde, gehoorzaamheid en vrucht is geen bewijs van volwassen geloof.</p>
       <p><strong>Gespreksvraag:</strong> Verwacht jij werkelijk iets van de Heilige Geest—zonder Hem te verwarren met alleen gevoel of spektakel?</p>`
+  }],
+  "40-45": [{
+    id: "plaatsvervanging",
+    label: "Verdieping: Hij neemt onze plaats in",
+    title: "Hij neemt onze plaats in",
+    intro: "Marcus 1:40–45 · de omwisseling van plaats",
+    content: `<p>Jezus geeft de gereinigde man opdracht zich aan de priester te laten zien. Dat sluit aan bij Leviticus 14. De priester kon vaststellen dat iemand rein was, waardoor de weg naar deelname aan het gewone gemeenschapsleven weer werd geopend.</p>
+      <p>Daarnaast geeft Jezus hem een nadrukkelijk bevel om niemand over de gebeurtenis te vertellen. De man gehoorzaamt echter niet. Zijn enthousiasme over Jezus gaat niet samen met gehoorzaamheid aan Jezus. Het gevolg is dat Jezus niet meer openlijk een stad kan binnengaan. Hij moet buiten, op eenzame plaatsen, verblijven.</p>
+      <p>Hier ontstaat een opvallende literaire omkering: de man die buiten moest leven krijgt de mogelijkheid om terug te keren, terwijl Jezus buiten de steden verblijft. De onreine wordt gereinigd; de Heilige draagt de gevolgen. Marcus zegt niet dat Jezus zelf de huidaandoening krijgt of ritueel onrein wordt. Evenmin legt hij de gebeurtenis hier expliciet uit als plaatsvervanging. Toch mogen we vanuit het geheel van het evangelie hierin een voorafschaduwing van het kruis herkennen.</p>
+      <p>Mattheüs 8:16-17 legt die verbinding expliciet bij Jezus’ genezingen: Hij vervult Jesaja’s woorden over het dragen van onze ziekten. Het heil dat Jezus brengt is niet goedkoop. Hij gaat onze gebroken wereld binnen, draagt ons lijden en neemt uiteindelijk onze schuld op Zich. Hebreeën 13:12 verbindt zijn lijden buiten de stadspoort met onze heiliging.</p>
+      <p>Misschien denk jij dat je eerst jezelf moet reinigen voordat je bij Jezus mag komen. Eerst beter worden. Eerst bewijzen dat je het waard bent. Maar deze man komt zoals hij is. Hij heeft niets om Jezus aan te bieden behalve zijn nood. En Jezus raakt hem aan.</p>
+      <p>Ook wanneer jij je onaanraakbaar voelt, mag je tot Hem komen. Wat jij gedaan hebt, kan werkelijk zonde zijn en om bekering vragen. Wat jou is aangedaan, is niet jouw schuld. Geen van beide maakt je voor Christus onbereikbaar. Zijn genade is groter dan jouw schaamte. Dat is geen belofte dat elke ziekte nu verdwijnt, maar wel dat wie tot Hem komt niet wordt afgewezen (Johannes 6:37).</p>
+      <blockquote class="quote-card"><p>“Hij nam een lichaam aan dat kon sterven, opdat het waardig zou zijn in de plaats van allen te sterven.”</p><cite>Athanasius, Over de menswording van het Woord, §9; Engelse brontekst: newadvent.org/fathers/2802.htm.</cite></blockquote>
+      <div class="core-card"><span>KERNGEDACHTE</span><p>Christus neemt onze plaats in, zodat wij mogen delen in zijn leven.</p></div>`
   }]
 };
 
 const bookRoute = [
-  ["1:1–15", "Het goede nieuws begint", "Jezus verschijnt, God maakt bekend wie Hij is en zijn Koninkrijk komt dichtbij.", true],
-  ["1:16–45", "Jezus roept en herstelt", "De eerste leerlingen volgen Hem en Jezus laat zijn gezag en ontferming zien."],
+  ["1:1–15", "Het goede nieuws begint", "Jezus verschijnt, God maakt bekend wie Hij is en zijn Koninkrijk komt dichtbij.", "1"],
+  ["1:16–45", "Wanneer Gods Koninkrijk dichtbij komt", "Jezus roept, onderwijst met gezag, bevrijdt, geneest en herstelt. Maar wie is Hij, en wat betekent het Hem te volgen?", "16-20"],
   ["2:1–3:6", "Genade roept weerstand op", "Jezus vergeeft, roept onverwachte mensen en botst met religieuze zekerheden."],
   ["3:7–35", "Een nieuwe familie", "Menigten komen naar Jezus en Hij vormt een gemeenschap rond Gods wil."],
   ["4:1–41", "Luisteren naar het Koninkrijk", "Gelijkenissen over Gods Koninkrijk en een storm die gehoorzaamt."],
@@ -658,7 +983,7 @@ function renderHome() {
     <main class="home">
       <div class="section-head"><div><p class="eyebrow">De route door het boek</p><h2>Het verhaal van Jezus</h2></div><span class="route-count">15 avonden</span></div>
       <div class="book-route">${bookRoute.map(([ref, title, summary, available], index) => available
-        ? `<button class="route-item is-available" data-open="1"><span class="route-number">${index + 1}</span><span class="route-copy"><small>Marcus ${ref} · Nu beschikbaar</small><strong>${title}</strong><span>${summary}</span></span><span class="route-arrow">→</span></button>`
+        ? `<button class="route-item is-available" data-open="${available}"><span class="route-number">${index + 1}</span><span class="route-copy"><small>Marcus ${ref} · Nu beschikbaar</small><strong>${title}</strong><span>${summary}</span></span><span class="route-arrow">→</span></button>`
         : `<div class="route-item is-upcoming" aria-disabled="true"><span class="route-number">${index + 1}</span><span class="route-copy"><small>Marcus ${ref}</small><strong>${title}</strong><span>${summary}</span></span><span class="route-status">Volgt</span></div>`
       ).join("")}</div>
     </main>
@@ -667,29 +992,34 @@ function renderHome() {
   bind();
 }
 
+const translationFor = id => translations[id][state.translation] ? state.translation : Object.keys(translations[id])[0];
+
 function scriptureContext(activePassage) {
-  return passages.map(p => `<article class="scripture-passage ${p.id === activePassage.id ? "is-active" : ""}" data-context-passage="${p.id}" role="button" tabindex="0" ${p.id === activePassage.id ? 'aria-current="true"' : ""}>
+  return studyOf(activePassage.id).passages.map(id => passages.find(item => item.id === id)).map(p => `<article class="scripture-passage ${p.overview ? "is-overview" : ""} ${p.id === activePassage.id ? "is-active" : ""}" data-context-passage="${p.id}" role="button" tabindex="0" ${p.id === activePassage.id ? 'aria-current="true"' : ""}>
     <span class="scripture-ref">${p.ref}</span>
-    <p>${translations[p.id][state.translation]}</p>
+    <p>${translations[p.id][translationFor(p.id)]}</p>
   </article>`).join("");
 }
 
 function renderStudy() {
   const p = passages.find(item => item.id === state.current) || passages[0];
+  const study = studyOf(p.id);
+  const shownTranslation = translationFor(p.id);
+  const tabs = [["ontdek","Ontdek"],["doordenk","Denk verder"],["uitleg","Uitleg & quotes"], ...(p.closing ? [["afsluiting","Afsluiting"]] : []), ["notitie","Notities"]];
   app.innerHTML = `<div class="shell">${header()}${installOverlay()}${themeOverlay()}<main class="study">
     <button class="back" data-action="home">← Heel Marcus</button>
-    <header class="study-head"><p class="book-path">Marcus <span>›</span> Het goede nieuws begint</p><p class="reference">${p.ref}</p><h1>${p.title}</h1><p class="summary">${p.summary}</p></header>
+    <header class="study-head"><p class="book-path">Marcus <span>›</span> ${study.title}</p><p class="reference">${p.ref}</p><h1>${p.title}</h1><p class="summary">${p.summary}</p></header>
     <section class="translation-reader" aria-label="Bijbelvertaling">
       <div class="translation-tabs" role="tablist" aria-label="Kies Bijbelvertaling">
-        ${Object.keys(translations[p.id]).map(name => `<button role="tab" aria-selected="${state.translation === name ? "true" : "false"}" class="translation-tab ${state.translation === name ? "active" : ""}" data-translation="${name}">${name}</button>`).join("")}
+        ${Object.keys(translations[p.id]).map(name => `<button role="tab" aria-selected="${shownTranslation === name ? "true" : "false"}" class="translation-tab ${shownTranslation === name ? "active" : ""}" data-translation="${name}">${name}</button>`).join("")}
       </div>
-      <div class="scripture-scroll" tabindex="0" aria-label="Marcus 1 in ${state.translation}. Scroll om de verzen ervoor en erna te lezen.">
+      <div class="scripture-scroll" tabindex="0" aria-label="Marcus 1 in ${shownTranslation}. Scroll om de verzen ervoor en erna te lezen.">
         ${scriptureContext(p)}
       </div>
       <p class="scroll-cue">Scroll in de tekst om ervoor en erna te lezen</p>
     </section>
     <nav class="tabs" aria-label="Onderdelen">
-      ${[["ontdek","Ontdek"],["doordenk","Denk verder"],["uitleg","Uitleg & quotes"],["notitie","Notities"]].map(([id,label]) => `<button class="tab ${state.tab === id ? "active" : ""} ${id === "uitleg" && (quotes[p.id] || themeTopics[p.id]) ? "has-extra" : ""}" data-tab="${id}">${label}</button>`).join("")}
+      ${tabs.map(([id,label]) => `<button class="tab ${state.tab === id ? "active" : ""} ${id === "uitleg" && (quotes[p.id] || themeTopics[p.id]) ? "has-extra" : ""}" data-tab="${id}">${label}</button>`).join("")}
     </nav>
     ${state.tab === "tekst" ? "" : `<section class="panel">${panel(p)}</section>`}
   </main></div>`;
@@ -711,8 +1041,9 @@ function panel(p) {
       ${visible.map((q, i) => `<div class="question-card vote-question"><div><span class="question-count">VRAAG ${i + 1}</span><p>${q.text}</p></div>${state.group ? voteButton(p.id, q.index) : ""}</div>`).join("")}
       ${!showEverything && p.questions.length > featured.length ? `<button class="reveal" data-action="all-questions">Toon alle ${p.questions.length} vragen</button>` : ""}`;
   }
-  if (state.tab === "doordenk") return `${passageContext[p.id] ? `<aside class="context-card"><span>WAAR ZIJN WE?</span><h3>${passageContext[p.id].title}</h3><p>${passageContext[p.id].text}</p></aside>` : ""}<p class="eyebrow">Laat de stilte werken</p><h2>Maak het persoonlijk</h2><div class="question-card primary"><span class="question-count">INDRINGENDE VRAAG</span><p>${p.primary}</p></div><p>Geef niet te snel zelf antwoord. Vraag door met: <em>“Wat maakt dat je dat zegt?”</em> of <em>“Waar zie je dat in de tekst?”</em></p>${mediaLinks[p.id] ? `<a class="media-link" href="${mediaLinks[p.id].url}" target="_blank" rel="noopener noreferrer"><span class="media-icon">▶</span><span><strong>${mediaLinks[p.id].title}</strong><small>${mediaLinks[p.id].description}</small></span><span class="media-arrow">↗</span></a>` : ""}<div class="panel-divider"></div><p class="eyebrow">De Bijbel legt de Bijbel uit</p><h2>Verder lezen</h2><div class="refs">${p.refs.map(([ref, note]) => `<div class="ref-card"><strong>${ref}</strong><span>${note}</span></div>`).join("")}</div>`;
-  if (state.tab === "uitleg") return `<p class="eyebrow">Na het ontdekken</p><h2>Achtergrond en uitleg</h2>${state.revealed ? `<div class="explanation">${p.explanation}</div>` : `<p>Open de uitleg pas nadat jullie zelf goed hebben gekeken en gedacht.</p><button class="reveal" data-action="reveal">Wij hebben eerst zelf ontdekt — open uitleg</button>`}${themeTopics[p.id] ? `<div class="theme-buttons">${themeTopics[p.id].map(topic => `<button class="theme-button" data-theme="${topic.id}"><span><small>VERDIEPING</small><strong>${topic.label}</strong></span><b>Open →</b></button>`).join("")}</div>` : ""}${quotes[p.id] ? `<div class="panel-divider"></div><p class="eyebrow">Om te laten landen</p><h2>Quotes en kernzinnen</h2><div class="quotes">${quotes[p.id].map(item => `<blockquote class="quote-card"><p>“${item.text}”</p><cite>${item.source}</cite></blockquote>`).join("")}</div>` : ""}`;
+  if (state.tab === "doordenk") return `${passageContext[p.id] ? `<aside class="context-card"><span>WAAR ZIJN WE?</span><h3>${passageContext[p.id].title}</h3><p>${passageContext[p.id].text}</p></aside>` : ""}<p class="eyebrow">Laat de stilte werken</p><h2>Maak het persoonlijk</h2><div class="question-card primary"><span class="question-count">${p.primaryLabel || "INDRINGENDE VRAAG"}</span><p>${p.primary}</p></div><p>Geef niet te snel zelf antwoord. Vraag door met: <em>“Wat maakt dat je dat zegt?”</em> of <em>“Waar zie je dat in de tekst?”</em></p>${mediaLinks[p.id] ? `<a class="media-link" href="${mediaLinks[p.id].url}" target="_blank" rel="noopener noreferrer"><span class="media-icon">▶</span><span><strong>${mediaLinks[p.id].title}</strong><small>${mediaLinks[p.id].description}</small></span><span class="media-arrow">↗</span></a>` : ""}<div class="panel-divider"></div><p class="eyebrow">De Bijbel legt de Bijbel uit</p><h2>Verder lezen</h2><div class="refs">${p.refs.map(([ref, note]) => `<div class="ref-card"><strong>${ref}</strong><span>${note}</span></div>`).join("")}</div>`;
+  if (state.tab === "uitleg") return `<p class="eyebrow">Na het ontdekken</p><h2>Achtergrond en uitleg</h2>${state.revealed ? `<div class="explanation">${p.explanation}</div>` : `<p>Open de uitleg pas nadat jullie zelf goed hebben gekeken en gedacht.</p><button class="reveal" data-action="reveal">Wij hebben eerst zelf ontdekt — open uitleg</button>`}${themeTopics[p.id] ? `<div class="theme-buttons">${themeTopics[p.id].map(topic => `<button class="theme-button" data-theme="${topic.id}"><span><small>VERDIEPING</small><strong>${topic.label}</strong></span><b>Open →</b></button>`).join("")}</div>` : ""}${quotes[p.id] ? `<div class="panel-divider"></div><p class="eyebrow">Om te laten landen</p><h2>Quotes en kernzinnen</h2><div class="quotes">${quotes[p.id].map(item => `<blockquote class="quote-card"><p>“${item.text}”</p><cite>${item.source}</cite></blockquote>`).join("")}</div>` : ""}${p.core ? `<div class="core-card"><span>KERNGEDACHTE</span><p>${p.core}</p></div>` : ""}${studyOf(p.id).note ? `<p class="study-note">${studyOf(p.id).note}</p>` : ""}`;
+  if (state.tab === "afsluiting" && p.closing) return `<p class="eyebrow">Afsluiting</p><h2>${p.closing.title}</h2>${p.closing.text.map(text => `<p>${text}</p>`).join("")}<div class="panel-divider"></div><p class="eyebrow">Samen afronden</p><h2>Vragen om mee af te sluiten</h2>${p.closing.questions.map((text, i) => `<div class="question-card"><span class="question-count">VRAAG ${i + 1}</span><p>${text}</p></div>`).join("")}<div class="panel-divider"></div><p class="eyebrow">Samen bidden</p><h2>Gebed</h2><blockquote class="prayer-card"><p>${p.closing.prayer}</p></blockquote>`;
   const note = storage.read(`marcus-note-${p.id}`, "");
   return `<p class="eyebrow">Alleen op dit apparaat</p><h2>Notities</h2><p>Wat raakte je, welke vraag bleef hangen en wat wil je onthouden?</p><textarea class="note-area" data-note="${p.id}" placeholder="Schrijf hier je notities…">${escapeHtml(note)}</textarea><p class="note-status" aria-live="polite"></p>`;
 }
@@ -856,7 +1187,7 @@ function bind() {
   const reader = app.querySelector(".scripture-scroll");
   const activePassage = reader?.querySelector(".scripture-passage.is-active");
   if (reader && activePassage) requestAnimationFrame(() => {
-    reader.scrollTop = activePassage.offsetTop - (reader.clientHeight - activePassage.offsetHeight) / 2;
+    reader.scrollTop += activePassage.getBoundingClientRect().top - reader.getBoundingClientRect().top - (reader.clientHeight - activePassage.offsetHeight) / 2;
   });
 }
 

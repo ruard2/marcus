@@ -1,6 +1,6 @@
 # Ontdek Marcus
 
-Een installeerbare, privacyvriendelijke webapp om Marcus vers voor vers te ontdekken. De eerste studie behandelt Marcus 1:1–15.
+Een installeerbare, privacyvriendelijke webapp om Marcus vers voor vers te ontdekken. Beschikbaar: Marcus 1:1–15 (Het goede nieuws begint) en Marcus 1:16–45 (Wanneer Gods Koninkrijk dichtbij komt).
 
 ## Lokaal starten
 
@@ -37,12 +37,13 @@ De stemgegevens bestaan alleen in het geheugen van de server. Tien minuten nadat
 
 ## Inhoud aanpassen
 
-Alle studie-inhoud staat bovenaan in `app.js`, in de lijst `passages`. Elke passage bevat:
+Alle studie-inhoud staat bovenaan in `app.js`. De lijst `studies` bepaalt welke gedeelten samen één avond vormen; de lijst `passages` bevat de gedeelten zelf. Elke passage bevat:
 
 - een verwijzing, titel en de NBV21-, HSV- en BGT-weergave;
 - ontdekkingsvragen;
 - één indringende hoofdvraag;
 - achtergrond en uitleg;
-- verwijzingen naar andere Bijbelgedeelten.
+- verwijzingen naar andere Bijbelgedeelten;
+- optioneel een kerngedachte (`core`), een eigen label voor de hoofdvraag (`primaryLabel`) en een afsluiting met vragen en gebed (`closing`).
 
 De kernteksten zijn bewust als parafrase aangeduid. Daardoor kan de groep zelf een gewenste Bijbelvertaling gebruiken.

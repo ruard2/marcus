@@ -128,6 +128,7 @@ h1 { margin: 0; max-width: 760px; font-size: clamp(3.2rem, 8vw, 6.6rem); }
 .scripture-scroll { position: relative; height: clamp(260px, 38vh, 390px); margin-top: -1px; padding: 38px clamp(14px, 4vw, 34px); overflow-y: auto; overscroll-behavior: contain; scroll-behavior: smooth; scroll-snap-type: y proximity; border: 1px solid var(--line); border-top: 3px solid var(--green); border-radius: 17px; background: linear-gradient(#eee8dc, #fffdf8 13%, #fffdf8 87%, #eee8dc); box-shadow: 0 12px 30px rgba(23,61,58,.08); scrollbar-color: var(--green-2) transparent; }
 .scripture-scroll:focus-visible { outline: 3px solid rgba(40,90,85,.2); outline-offset: 3px; }
 .scripture-passage { scroll-snap-align: center; margin: 0; padding: 18px 20px; border: 1px solid transparent; border-radius: 16px; color: #65716e; cursor: pointer; opacity: .66; transition: opacity .2s, background .2s, transform .2s, box-shadow .2s; }
+.scripture-passage:last-child { scroll-snap-align: end; }
 .scripture-passage:hover { opacity: .9; background: rgba(255,255,255,.62); }
 .scripture-passage.is-active { position: relative; color: var(--ink); opacity: 1; border-color: #d2c5b2; background: #fff; box-shadow: 0 10px 28px rgba(23,61,58,.12); transform: scale(1.015); }
 .scripture-passage.is-active::before { position: absolute; inset: 14px auto 14px -1px; width: 4px; border-radius: 0 4px 4px 0; background: var(--clay); content: ""; }
@@ -138,7 +139,7 @@ h1 { margin: 0; max-width: 760px; font-size: clamp(3.2rem, 8vw, 6.6rem); }
 .context-card span { color: var(--green-2); font-size: .74rem; font-weight: 900; letter-spacing: .12em; }
 .context-card h3 { margin: 7px 0 8px; font-size: 1.45rem; }
 .context-card p { margin: 0; color: #3d5652; }
-.tabs { position: fixed; right: 16px; bottom: max(12px, env(safe-area-inset-bottom)); left: 16px; z-index: 40; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; width: min(780px, calc(100% - 32px)); margin: auto; padding: 8px; border: 1px solid rgba(221,215,202,.9); border-radius: 22px; background: rgba(255,253,248,.92); box-shadow: 0 15px 45px rgba(23,61,58,.2); backdrop-filter: blur(16px); }
+.tabs { position: fixed; right: 16px; bottom: max(12px, env(safe-area-inset-bottom)); left: 16px; z-index: 40; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 7px; width: min(780px, calc(100% - 32px)); margin: auto; padding: 8px; border: 1px solid rgba(221,215,202,.9); border-radius: 22px; background: rgba(255,253,248,.92); box-shadow: 0 15px 45px rgba(23,61,58,.2); backdrop-filter: blur(16px); }
 .tab { min-width: 0; padding: 11px 9px; border: 1px solid var(--line); border-radius: 15px; color: var(--green); background: rgba(255,255,255,.82); font-size: .85rem; font-weight: 800; line-height: 1.18; }
 .tab.active { color: #fff; border-color: var(--green); background: var(--green); }
 .tab.has-extra:not(.active)::after { display: inline-block; width: 6px; height: 6px; margin: 0 0 2px 7px; border-radius: 50%; background: var(--gold); content: ""; }
@@ -167,6 +168,16 @@ h1 { margin: 0; max-width: 760px; font-size: clamp(3.2rem, 8vw, 6.6rem); }
 .quote-card { margin: 0; padding: 23px 25px; border-left: 5px solid var(--gold); border-radius: 0 18px 18px 0; background: #f4efe5; }
 .quote-card p { margin: 0; font: 1.25rem/1.5 Georgia, serif; }
 .quote-card cite { display: block; margin-top: 13px; color: var(--muted); font-size: .86rem; font-style: normal; font-weight: 750; }
+.quote-card cite { overflow-wrap: anywhere; }
+.theme-content .quote-card { margin: 26px 0 0; }
+.core-card { margin-top: 22px; padding: 20px 23px; border-radius: 18px; color: #fff; background: var(--green-2); }
+.core-card span { color: #cfe1dd; font-size: .74rem; font-weight: 900; letter-spacing: .12em; }
+.core-card p { margin: 7px 0 0; font-size: 1.12rem; font-weight: 750; line-height: 1.5; }
+.study-note { margin: 26px 0 0; color: var(--muted); font-size: .86rem; }
+.prayer-card { margin: 0; padding: 24px 26px; border: 1px solid #d2c5b2; border-radius: 18px; background: #fff; }
+.prayer-card p { margin: 0; font: italic 1.15rem/1.65 Georgia, serif; }
+.verse-num { margin-right: 3px; color: var(--clay); font: 800 .62em/1 system-ui, sans-serif; vertical-align: super; }
+.scripture-passage.is-overview p { font-style: normal; }
 .theme-buttons { display: grid; gap: 11px; margin-top: 28px; }
 .theme-button { display: flex; align-items: center; justify-content: space-between; gap: 18px; width: 100%; padding: 17px 19px; border: 1px solid #bfd4cf; border-radius: 16px; color: var(--green); background: #e6f0ed; text-align: left; }
 .theme-button span, .theme-button small, .theme-button strong { display: block; }
