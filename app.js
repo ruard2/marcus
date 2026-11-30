@@ -916,7 +916,8 @@ let state = {
   groupPanel: false,
   groupMessage: "",
   installHelp: false,
-  theme: null
+  theme: null,
+  expanded: null
 };
 let deferredInstall;
 let groupTimer;
@@ -975,6 +976,16 @@ function themeOverlay() {
   </section></div>`;
 }
 
+function routeGroup(ref, title, summary, firstPassage, index) {
+  const study = studyOf(firstPassage);
+  const open = state.expanded === study.id;
+  const items = study.passages.map(id => passages.find(item => item.id === id));
+  return `<div class="route-group ${open ? "is-open" : ""}">
+    <button class="route-item is-available" data-expand="${study.id}" aria-expanded="${open}" aria-controls="route-sub-${study.id}"><span class="route-number">${index + 1}</span><span class="route-copy"><small>Marcus ${ref} · Nu beschikbaar · ${items.length} gedeelten</small><strong>${title}</strong><span>${summary}</span></span><span class="route-arrow" aria-hidden="true">${open ? "▾" : "→"}</span></button>
+    ${open ? `<div class="route-sub" id="route-sub-${study.id}">${items.map((p, i) => `<button class="route-sub-item ${p.overview ? "is-overview" : ""}" data-open="${p.id}"><span class="route-sub-number">${p.overview ? "★" : i + 1}</span><span class="route-sub-copy"><small>${p.ref}</small><strong>${p.title}</strong></span><span class="route-sub-arrow" aria-hidden="true">→</span></button>`).join("")}</div>` : ""}
+  </div>`;
+}
+
 function renderHome() {
   state.current = null;
   app.innerHTML = `<div class="shell">${header()}${installOverlay()}
@@ -989,7 +1000,7 @@ function renderHome() {
     <main class="home">
       <div class="section-head"><div><p class="eyebrow">De route door het boek</p><h2>Het verhaal van Jezus</h2></div><span class="route-count">15 avonden</span></div>
       <div class="book-route">${bookRoute.map(([ref, title, summary, available], index) => available
-        ? `<button class="route-item is-available" data-open="${available}"><span class="route-number">${index + 1}</span><span class="route-copy"><small>Marcus ${ref} · Nu beschikbaar</small><strong>${title}</strong><span>${summary}</span></span><span class="route-arrow">→</span></button>`
+        ? routeGroup(ref, title, summary, available, index)
         : `<div class="route-item is-upcoming" aria-disabled="true"><span class="route-number">${index + 1}</span><span class="route-copy"><small>Marcus ${ref}</small><strong>${title}</strong><span>${summary}</span></span><span class="route-status">Volgt</span></div>`
       ).join("")}</div>
     </main>
@@ -1129,6 +1140,11 @@ async function joinGlobalGroup() {
 }
 
 function bind() {
+  app.querySelectorAll("[data-expand]").forEach(button => button.addEventListener("click", () => {
+    state.expanded = state.expanded === button.dataset.expand ? null : button.dataset.expand;
+    renderHome();
+    if (state.expanded) app.querySelector(`[data-expand="${state.expanded}"]`)?.focus({ preventScroll: true });
+  }));
   app.querySelectorAll("[data-open]").forEach(button => button.addEventListener("click", () => openPassage(button.dataset.open)));
   app.querySelectorAll("[data-context-passage]").forEach(passage => {
     const openFromReader = () => { if (passage.dataset.contextPassage !== state.current) openPassage(passage.dataset.contextPassage); };
@@ -1162,7 +1178,7 @@ function bind() {
       return joinGroup(code);
     }
     if (action === "leave-group") { clearInterval(groupTimer); state.group = null; state.groupPanel = false; localStorage.removeItem("marcus-group-code"); return state.current ? renderStudy() : renderHome(); }
-    if (action === "home") return renderHome();
+    if (action === "home") { if (state.current) state.expanded = studyOf(state.current).id; renderHome(); return window.scrollTo(0, 0); }
     if (action === "reveal") { state.revealed = true; return renderStudy(); }
     if (action === "all-questions") { state.showAllQuestions = true; return renderStudy(); }
     if (action === "install") {
